@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal Trainer premium com treinos personalizados, acompanhamento em tempo real e evolução visível.">
+  <meta property="og:title" content="CT Profit | Performance e Resultado">
+  <meta property="og:description" content="Landing page premium fitness com planos, resultados e contato direto.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1200&q=80">
+  
+  <title>Henrique | Evolução com Estratégia</title>
+  <link rel="icon" type="image/png" sizes="16x16" href="img/fivecon/fivecon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="img/fivecon/fivecon.ico">
+  <link rel="icon" type="image/png" sizes="48x48" href="img/fivecon/fivecon.ico">
+  <link rel="icon" type="image/png" sizes="192x192" href="img/fivecon/fivecon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="styles.css"> 
+</head>
+<body>
+  <div class="noise-layer" aria-hidden="true"></div>
+
+  <header class="header glass">
+    <a href="#home" class="brand">
+      <img src="img/imglogo.png" alt="Logo do Personal Trainer Henrique Costa" class="logo-mark" loading="eager" decoding="async">
+      <span class="logo-text">
+        HENRIQUE
+        <small>personal trainer</small>
+      </span>
+    </a>
+
+    <nav class="nav" id="navMenu">
+      <a href="#home"><i class="fa-solid fa-house"></i> Início</a>
+      <a href="#beneficios"><i class="fa-solid fa-bolt"></i> Benefícios</a>
+      <a href="#resultados"><i class="fa-solid fa-chart-line"></i> Resultados</a>
+      <a href="#frames"><i class="fa-solid fa-camera-retro"></i> Frames</a>
+      <a href="#planos"><i class="fa-solid fa-layer-group"></i> Planos</a>
+      <a href="#contato"><i class="fa-solid fa-headset"></i> Contato</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Alternar tema">
+        <i class="fa-solid fa-sun"></i>
+        <i class="fa-solid fa-moon"></i>
+      </button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <canvas id="particles" aria-hidden="true"></canvas>
+      <div class="hero-bg hero-parallax" aria-hidden="true"></div>
+      <div class="hero-overlay"></div>
+
+      <div class="hero-inner">
+        <div class="hero-left">
+          <p class="hero-kicker" data-reveal="left"><i class="fa-solid fa-fire-flame-curved"></i> Treinamento premium com orientação total</p>
+          <h1 class="hero-title" data-reveal="up">
+            Henr<span class="shine">ique</span>
+            <span class="stroke">Personal Trainer</span>
+          </h1>
+          <p class="hero-subtitle" data-reveal="up">
+            Estrutura clara: escolha o plano, acompanhe sua evolução e receba ajustes semanais para hipertrofia ou emagrecimento, com orientação contínua.
+          </p>
+          <div class="hero-actions" data-reveal="up">
+            <a href="#planos" class="btn btn-primary">
+              <i class="fa-solid fa-rocket"></i> Ver planos agora
+            </a>
+            <a href="#contato" class="btn btn-ghost btn-highlight">
+              <i class="fa-solid fa-message"></i> Falar com o treinador
+            </a>
+          </div>
+          <div class="hero-stats" data-reveal="up">
+            <div class="stat-card">
+              <i class="fa-solid fa-user-check"></i>
+              <div>
+                <strong>+100</strong>
+                <span>Alunos ativos</span>
+              </div>
+            </div>
+            <div class="stat-card">
+              <i class="fa-solid fa-stopwatch"></i>
+              <div>
+                <strong>90 dias</strong>
+                <span>Média para 1º resultado</span>
+              </div>
+            </div>
+            <div class="stat-card">
+              <i class="fa-solid fa-heart-pulse"></i>
+              <div>
+                <strong>3x</strong>
+                <span>Mais consistência</span>
+              </div>
+            </div>
+          </div>
+          <div class="scroll-indicator" aria-hidden="true">
+            <span></span>
+            Role para continuar
+          </div>
+        </div>
+
+        <div class="hero-right" data-reveal="zoom">
+          <div class="profile-frame">
+            <div class="profile-glow"></div>
+            <img class="hero-profile" src="img/img3.png" alt="Personal Trainer Henrique Costa" loading="eager" decoding="async">
+          </div>
+          <div class="floating-badge" aria-hidden="true">
+            <i class="fa-solid fa-signal"></i>
+            Evolução guiada em tempo real
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="beneficios" class="section">
+      <div class="container section-head" data-reveal="up">
+        <p class="eyebrow"><i class="fa-solid fa-bolt"></i> Benefícios</p>
+        <h2>Resultados consistentes com acompanhamento profissional</h2>
+        <p class="muted">Processo estruturado, feedback claro e experiência premium.</p>
+      </div>
+      <div class="container benefits-grid">
+        <article class="benefit-card" data-reveal="up">
+          <i class="fa-solid fa-brain"></i>
+          <h3>Plano estratégico</h3>
+          <p>Treinos desenhados para sua rotina com ajustes semanais.</p>
+        </article>
+        <article class="benefit-card" data-reveal="up">
+          <i class="fa-solid fa-mobile-screen"></i>
+          <h3>Suporte direto</h3>
+          <p>Contato direto via WhatsApp e check-ins por vídeo.</p>
+        </article>
+        <article class="benefit-card" data-reveal="up">
+          <i class="fa-solid fa-flask"></i>
+          <h3>Métricas claras</h3>
+          <p>Progresso acompanhado por frames e registros visuais.</p>
+        </article>
+        <article class="benefit-card" data-reveal="up">
+          <i class="fa-solid fa-sparkles"></i>
+          <h3>Experiência premium</h3>
+          <p>Experiência fluida, organização clara e zero fricção.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="resultados" class="section section-dark">
+      <div class="container section-head" data-reveal="up">
+        <p class="eyebrow"><i class="fa-solid fa-chart-line"></i> Resultados</p>
+        <h2>Transformações reais com acompanhamento contínuo</h2>
+        <p class="muted">Antes e depois com protocolo claro, alimentação alinhada e monitoramento próximo.</p>
+      </div>
+      <div class="container results-grid">
+        <article class="result-card" data-reveal="zoom">
+          <div class="result-tag"><i class="fa-solid fa-fire"></i> -32 kg em 8 meses</div>
+          <div class="frame-before-after">
+            <img loading="lazy" src="img/imgalunos/foto_2_antes.png" alt="Antes da evolução da aluna Sara">
+            <img loading="lazy" src="img/imgalunos/foto_2_depois.png" alt="Depois da evolução da aluna Sara">
+          </div>
+          <div class="result-content">
+            <h3>Sara</h3>
+            <p>-32 kg em 8 meses com foco, disciplina e evolução contínua.</p>
+          </div>
+          
+        </article>
+        <article class="result-card" data-reveal="zoom">
+          <div class="result-tag"><i class="fa-solid fa-heart-pulse"></i> -8 kg em 60 dias</div>
+          <div class="frame-before-after">
+            <img loading="lazy" src="img/imgalunos/foto_1_antes.jpeg" alt="Antes da evolução da aluna Sara">
+            <img loading="lazy" src="img/imgalunos/foto_1_depois.jpeg" alt="Depois da evolução da aluna Sara">
+          </div>
+          <div class="result-content">
+            <h3>Kelly</h3>
+            <p>Constância e rotina bem estruturadas.</p>
+          </div>
+        </article>
+        </article>
+        <article class="result-card" data-reveal="zoom">
+          <div class="result-tag"><i class="fa-solid fa-heart-pulse"></i> -8 kg em 60 dias</div>
+          <div class="frame-before-after">
+            <img loading="lazy" src="img/imgalunos/img.12.jpeg" alt="Antes da evolução da aluna Sara">
+            <img loading="lazy" src="img/imgalunos/img.9.jpeg" alt="Depois da evolução da aluna Sara">
+          </div>
+          <div class="result-content">
+            <h3>Felipe</h3>
+            <p>Constância e rotina bem estruturadas.</p>
+          </div>
+        </article>
+      </div>
+      <div class="container testimonials" data-reveal="up">
+        <blockquote>“Quero agradecer pelos 8 meses de acompanhamento, foco e disciplina. Com dedicação e paciência, eliminei 32 kg. Esse é só o começo do meu objetivo. Muito obrigada, Henrique.”
+        </blockquote>
+        <span>- Sara, aluna há 8 meses</span>
+      </div>
+      <div class="container testimonials" data-reveal="up">
+        <blockquote>“Minha gratidão é por você que não treinou apenas meu corpo, mas fortaleceu minha mente e minha confiança. Obrigada por cada palavra de incentivo, por não me deixar desistir e por fazer parte da minha evolução. Seu trabalho realmente transforma vidas.”
+        </blockquote>
+        <span>- Sara, aluna há 8 meses</span>
+      </div>
+      
+    </section>
+
+      <section id="frames" class="section">
+      <div class="container section-head" data-reveal="up">
+        <p class="eyebrow"><i class="fa-solid fa-camera-retro"></i> Frames</p>
+        <h2>Carrossel de evolução — rolagem automática</h2>
+        <p class="muted">Sequência contínua de antes e depois sem precisar arrastar.</p>
+      </div>
+      <div class="frames-carousel" aria-label="Carrossel de fotos de evolução">
+        <div class="frames-track" id="framesTrack">
+        <article class="frame-card" data-reveal="up">
+          <div class="frame-before-after">
+            <img loading="lazy" src="img/imgalunos/foto_2_antes.png" alt="Antes da evolução da aluna Sara">
+            <img loading="lazy" src="img/imgalunos/img.4.jpeg" alt="Depois da evolução da aluna Sara">
+          </div>
+          <div class="frame-info">
+            <h3>Sara</h3>
+            <p>-32 kg em 8 meses • Mais disposição</p>
+          </div>
+        </article>
+        <article class="frame-card" data-reveal="up">
+          <div class="frame-before-after">
+            <img loading="lazy" src="img/imgalunos/foto_1_antes.jpeg" alt="Antes da evolução da aluna Camila">
+            <img loading="lazy" src="img/imgalunos/foto_1_depois.jpeg" alt="Depois da evolução da aluna Camila">
+          </div>
+          <div class="frame-info">
+            <h3>Kelly</h3>
+            <p>60 dias • Mais energia</p>
+          </div>
+        </article>
+        <article class="frame-card" data-reveal="up">
+          <div class="frame-before-after">
+            <img loading="lazy" src="img/imgalunos/foto_01_antes.jpeg" alt="Antes da evolução do aluno Pedro">
+            <img loading="lazy" src="img/imgalunos/foto_01_depois.jpeg" alt="Depois da evolução do aluno Pedro">
+          </div>
+          <div class="frame-info">
+            <h3>Kelly</h3>
+            <p>60 dias • Mais energia</p>
+          </div>
+        </article>
+        <article class="frame-card" aria-hidden="true">
+          <div class="frame-before-after">
+            <img loading="lazy" src="img/imgalunos/img.13.jpeg" alt="Antes da evolução do aluno Felipe">
+            <img loading="lazy" src="img/imgalunos/img.10.jpeg" alt="Depois da evolução do aluno Felipe">
+          </div>
+          <div class="frame-info">
+            <h3>Felipe</h3>
+            <p>Constância e rotina consistentes</p>
+          </div>
+        </article>
+        <article class="frame-card" data-reveal="up">
+          <div class="frame-before-after">
+            <img loading="lazy" src="img/imgalunos/foto_001_antes.jpeg" alt="Antes da evolução da aluna Luiza">
+            <img loading="lazy" src="img/imgalunos/foto_001_depois.jpeg" alt="Depois da evolução da aluna Luiza">
+          </div>
+          <div class="frame-info">
+            <h3>Kelly</h3>
+            <p>60 dias • Mais energia</p>
+          </div>
+        </article>
+        <article class="frame-card" aria-hidden="true">
+          <div class="frame-before-after">
+            <img loading="lazy" src="img/imgalunos/img.12.jpeg" alt="Antes da evolução do aluno Felipe">
+            <img loading="lazy" src="img/imgalunos/img.9.jpeg" alt="Depois da evolução do aluno Felipe">
+          </div>
+          <div class="frame-info">
+            <h3>Felipe</h3>
+            <p>Condicionamento, constância e rotina consistentes</p>
+          </div>
+        </article>
+        <article class="frame-card" aria-hidden="true">
+          <div class="frame-before-after">
+            <img loading="lazy" src="img/imgalunos/foto_2_antes.png" alt="">
+            <img loading="lazy" src="img/imgalunos/img.4.jpeg" alt="">
+          </div>
+          <div class="frame-info">
+            <h3>Sara</h3>
+            <p>-32 kg em 8 meses • Mais disposição</p>
+          </div>
+        </article>
+        <article class="frame-card" aria-hidden="true">
+          <div class="frame-before-after">
+            <img loading="lazy" src="img/imgalunos/foto_1_antes.jpeg" alt="">
+            <img loading="lazy" src="img/imgalunos/foto_1_depois.jpeg" alt="">
+          </div>
+          <div class="frame-info">
+            <h3>Sara</h3>
+            <p>-32 kg em 8 meses • Mais disposição</p>
+          </div>
+        </article>
+        <article class="frame-card" aria-hidden="true">
+          <div class="frame-before-after">
+            <img loading="lazy" src="img/imgalunos/img.11.jpeg" alt="Antes da evolução do aluno Felipe">
+            <img loading="lazy" src="img/imgalunos/img.8.jpeg"">
+          </div>
+          <div class="frame-info">
+            <h3>Felipe</h3>
+            <p>Condicionamento, constância e rotina consistentes</p>
+          </div>
+        </article>
+        </div>
+      </div>
+      <p class="frames-hint">Carrossel automático de evolução.</p>
+    </section>
+
+    <section id="planos" class="section section-dark">
+      <div class="container section-head" data-reveal="up">
+        <p class="eyebrow"><i class="fa-solid fa-layer-group"></i> Planos</p>
+        <h2>Planos e valores para o ritmo que você quer</h2>
+        <p class="muted">Planos claros, benefícios objetivos e destaque para o mais escolhido.</p>
+      </div>
+      <div class="container plans-grid">
+        <article class="plan-card" data-reveal="up">
+          <h3><i class="fa-solid fa-dumbbell"></i> Aula por dia</h3>
+          <p class="price">R$ 100<span>/dia</span></p>
+          <ul>
+            <li><i class="fa-solid fa-user-check"></i> Atendimento presencial individual</li>
+            <li><i class="fa-solid fa-sliders"></i> Treino ajustado ao seu objetivo</li>
+            <li><i class="fa-solid fa-circle-check"></i> Correção técnica em tempo real</li>
+          </ul>
+          <a href="https://wa.me/5535984280114?text=Ola%21%20Tenho%20interesse%20na%20Aula%20por%20dia.%20Pode%20me%20passar%20detalhes%3F" target="_blank" rel="noopener" class="btn btn-primary">Agendar aula</a>
+        </article>
+        <article class="plan-card featured" data-reveal="up">
+          <span class="badge"><i class="fa-solid fa-dumbbell"></i> Mais escolhido</span>
+          <h3><i class="fa-solid fa-laptop"></i> Consultoria</h3>
+          <p>Plano remoto para quem prefere treinar no próprio ritmo, com suporte técnico e ajustes por videochamada.</p>
+          <p class="price">R$ 250<span>/2 meses</span></p>
+          <ul>
+            <li><i class="fa-solid fa-clipboard-check"></i> Avaliação inicial e metas</li>
+            <li><i class="fa-solid fa-rotate"></i> Ajuste quinzenal</li>
+            <li><i class="fa-solid fa-headset"></i> Suporte dedicado por WhatsApp</li>
+          </ul>
+          <a href="https://wa.me/5535984280114?text=Ola%21%20Tenho%20interesse%20na%20Consultoria%20de%202%20meses.%20Pode%20me%20passar%20detalhes%3F" target="_blank" rel="noopener" class="btn btn-primary">Quero a consultoria 2 meses</a>
+        </article>
+        <article class="plan-card" data-reveal="up">
+          <h3><i class="fa-solid fa-laptop"></i> Consultoria 3 meses</h3>
+          <p>Plano remoto com acompanhamento contínuo e estratégia de evolução mais longa.</p>
+          <p class="price">R$ 350<span>/3 meses</span></p>
+          <ul>
+            <li><i class="fa-solid fa-arrow-trend-up"></i> Progressão planejada</li>
+            <li><i class="fa-solid fa-image-portrait"></i> Check-in por foto e métricas</li>
+            <li><i class="fa-solid fa-chart-line"></i> Relatórios mensais de evolução</li>
+          </ul>
+          <a href="https://wa.me/5535984280114?text=Ola%21%20Tenho%20interesse%20na%20Consultoria%20de%203%20meses.%20Pode%20me%20passar%20detalhes%3F" target="_blank" rel="noopener" class="btn btn-ghost">Quero a consultoria 3 meses</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="chamada" class="section">
+      <div class="container section-head" data-reveal="up">
+        <p class="eyebrow"><i class="fa-solid fa-bullseye"></i> Próximo passo</p>
+        <h2>Resultado recente e início imediato</h2>
+        <p class="muted">Veja um resultado recente e inicie seu acompanhamento com prioridade.</p>
+      </div>
+      <div class="container members-grid">
+        <article class="result-card" data-reveal="zoom">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1549060279-7e168fcee0c2?auto=format&fit=crop&w=900&q=80" alt="Resultado recente de aluna">
+          <div class="result-content">
+            <h3>90 dias de consistência</h3>
+            <p>Redução de gordura, aumento de força e disposição diária.</p>
+          </div>
+        </article>
+        <div class="card cta-card" data-reveal="up">
+          <h3>Fale agora e comece</h3>
+          <p>Fale no WhatsApp e receba a recomendação do plano ideal com início imediato.</p>
+          <a href="https://wa.me/5535984280114?text=Ol%C3%A1%21%20Tenho%20interesse%20em%20treinar%20com%20voc%C3%AA.%20Quero%20informa%C3%A7%C3%B5es%20sobre%20planos%20e%20hor%C3%A1rios." target="_blank" rel="noopener" class="btn btn-primary">
+            <i class="fa-brands fa-whatsapp"></i> Saiba mais no WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="pagamento" class="section section-dark">
+      <div class="container section-head" data-reveal="up">
+        <p class="eyebrow"><i class="fa-solid fa-wallet"></i> Pagamento</p>
+        <h2>Formas simples para fechar seu plano</h2>
+        <p class="muted">Transparência, agilidade e vaga garantida.</p>
+      </div>
+      <div class="container payment-grid">
+        <div class="card" data-reveal="up">
+          <h3><i class="fa-solid fa-credit-card"></i> Opções</h3>
+          <ul class="pagamentos payment-list">
+            <li><i class="fa-solid fa-money-bill"></i> Dinheiro</li>
+            <li><i class="fa-solid fa-credit-card"></i> Cartão (crédito ou débito)</li>
+            <li><i class="fa-solid fa-qrcode"></i> Pix</li>
+            <li><i class="fa-solid fa-repeat"></i> Assinatura mensal recorrente</li>
+          </ul>
+          <p class="payment-note">Confirmação rápida para garantir sua vaga.</p>
+        </div>
+        <div class="card" data-reveal="up">
+          <h3><i class="fa-solid fa-clipboard-check"></i> Condições</h3>
+          <ul class="pagamentos payment-list">
+            <li><i class="fa-solid fa-circle-check"></i> Pagamento confirmado, vaga reservada</li>
+            <li><i class="fa-solid fa-clock"></i> Primeira avaliação em até 24h</li>
+            <li><i class="fa-solid fa-calendar-check"></i> Início do acompanhamento na mesma semana</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="section">
+      <div class="container section-head" data-reveal="up">
+        <p class="eyebrow"><i class="fa-solid fa-headset"></i> Contato</p>
+        <h2>Fale comigo e inicie seu acompanhamento</h2>
+      </div>
+      <div class="container contact-grid">
+        <div class="card contact-card" data-reveal="left">
+          <h3><i class="fa-solid fa-comments"></i> Contato rápido</h3>
+          <p class="muted">Escolha o canal preferido e fale diretamente com o treinador.</p>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="https://wa.me/5535984280114?text=Ol%C3%A1%21%20Tenho%20interesse%20em%20treinar%20com%20voc%C3%AA.%20Quero%20informa%C3%A7%C3%B5es%20sobre%20planos%20e%20hor%C3%A1rios." target="_blank" rel="noopener">
+              <i class="fa-brands fa-whatsapp"></i> WhatsApp imediato
+            </a>
+            <a class="btn btn-ghost" href="tel:+5535984280114">
+              <i class="fa-solid fa-phone"></i>Email direto
+            </a>
+          </div>
+          <div class="contact-meta">
+            <span><i class="fa-brands fa-whatsapp"></i> +55 35 98428-0114</span>
+            <a href="mailto:chenriquecezar@icloud.com"><i class="fa-solid fa-envelope"></i> chenriquecezar@icloud.com</a>
+          </div>
+        </div>
+
+        <form class="card form" id="contactForm" data-reveal="right">
+          <h3><i class="fa-solid fa-clipboard-list"></i> Informações para iniciar o acompanhamento</h3>
+          <p class="muted form-note">Preencha os campos abaixo para receber a recomendação do plano ideal.</p>
+          <div class="form-grid">
+            <input type="text" id="nome" placeholder="Seu nome" autocomplete="name" required>
+            <input type="number" id="idade" placeholder="Sua idade" min="0" step="1" inputmode="numeric" required>
+          </div>
+          <div class="form-grid">
+            <input type="number" id="peso" placeholder="Seu peso (kg)" min="0" step="0.1" inputmode="decimal" required>
+            <input type="number" id="altura" placeholder="Sua altura (m)" min="0" step="0.01" inputmode="decimal" required>
+          </div>
+          <input type="text" id="dias" placeholder="Dias disponíveis para treinar (ex.: Seg, Qua, Sex)" autocomplete="off" required>
+          <input type="text" id="horario" placeholder="Horário disponível para treino" autocomplete="off" required>
+          <textarea id="objetivo" rows="3" placeholder="Qual é o seu objetivo? (emagrecer, ganhar massa etc.)" required></textarea>
+          <button type="submit" class="btn btn-primary">
+            <i class="fa-solid fa-paper-plane"></i> Enviar dados
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand">
+          <img src="img/imglogo.png" alt="Logo do Personal Trainer Henrique Costa" class="logo-mark" loading="eager" decoding="async">
+          <span class="logo-text">Henrique<small>Personal Trainer.</small></span>
+        </a>
+        <p class="muted">Transformando vidas por meio de movimento estratégico e acompanhamento de alta performance.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-nav">
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="#home">Início</a></li>
+          <li><a href="#beneficios">Benefícios</a></li>
+          <li><a href="#resultados">Resultados</a></li>
+          <li><a href="#planos">Planos</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Unidade</h4>
+        <p class="muted"><i class="fa-solid fa-location-dot"></i> Locais de atendimento presencial em Extrema-MG:
+          CT Profit, Speed, Fitstrong, Evoque e São Judas</p>
+        <p class="muted"><i class="fa-solid fa-clock"></i> Horário a combinar</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2026 Henrique Personal. Evolução guiada, resultado real.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a class="whatsapp-fixed" href="https://wa.me/5535984280114?text=Ol%C3%A1%21%20Tenho%20interesse%20em%20treinar%20com%20voc%C3%AA.%20Quero%20informa%C3%A7%C3%B5es%20sobre%20planos%20e%20hor%C3%A1rios." target="_blank" rel="noopener" aria-label="Atendimento no WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <script src="https://unpkg.com/scrollreveal"></script>
+  <script src="script.js"></script>
+</body>
+</html>
